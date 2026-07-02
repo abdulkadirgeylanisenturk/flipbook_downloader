@@ -1,0 +1,32 @@
+
+# Downloaded images
+flipbook_images/
+book_images/
+
+# Output PDFs
+*.pdf
+
+# Temporary files
+*.pyc
+__pycache__/
+*.tmp
+
+# Node.js temp files
+*.log
+
+# Old analysis and test files
+page_content.html
+book_page.html
+decoded_pages.json
+book_config.json
+config.js
+analyze_*.py
+download_*.py
+decode_*.py
+get_*.py
+test.py
+*.min.js
+LoadingJS.js
+resource_skeleton.js
+fliphtml5_downloader.py
+
