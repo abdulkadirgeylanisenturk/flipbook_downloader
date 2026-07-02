@@ -29,4 +29,6 @@ test.py
 LoadingJS.js
 resource_skeleton.js
 fliphtml5_downloader.py
+decode_fliphtml5.js
+.vscode/
 
